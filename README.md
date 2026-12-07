@@ -37,7 +37,7 @@ LetX is listed in Claude's connector directory and in ChatGPT's plugin directory
 
 | Repository | What it does | Start |
 |:--|:--|:--|
-| **[freelm](https://github.com/shihabshahrier/freelm)** | Free LLM API for Python and Node.js. One OpenAI-compatible client, or a local endpoint, over the free tiers of Gemini, Groq, OpenRouter, Cloudflare Workers AI, Mistral, NVIDIA NIM and more, with automatic failover. MIT.[^freelm] | `pip install freelm` · `npm install freelm` |
+| **[freelm](https://github.com/shihabshahrier/freelm)** | Free LLM API for Python and Node.js. One OpenAI-compatible client, or a local endpoint, over the free tiers of Gemini, Groq, OpenRouter, Cloudflare Workers AI, NVIDIA NIM, Requesty and more, with automatic failover. MIT.[^freelm] | `pip install freelm` · `npm install freelm` |
 | **[letx-plugin](https://github.com/Shahriar-Labs/letx-plugin)** | The LetX plugin for Claude and ChatGPT: the LetX MCP server (find a template, edit a project, compile to PDF) and two skills. | `claude plugin install letx@anthropic-plugin-directory` |
 | **[latex-templates](https://github.com/Shahriar-Labs/latex-templates)** | Free, MIT-licensed, compile-tested LaTeX templates: theses, journal articles, CVs, grant proposals, posters and slides. | [browse](https://github.com/Shahriar-Labs/latex-templates) |
 | **[softco](https://github.com/shihabshahrier/softco)** | An agent skill that makes a coding agent work like a software company: discovery, design, documentation, tests, code, infrastructure and deployment, in that order. MIT. | [read](https://github.com/shihabshahrier/softco#readme) |
