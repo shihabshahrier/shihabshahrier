@@ -1,17 +1,17 @@
 %% Master resume: Shihab Shahriar Antor
 %% Compile with pdfLaTeX (letX default). Single column, text-selectable, ATS-safe.
-%% Numbers are from https://letx.app/stats (verified 15 Nov 2026). Update them in one place:
+%% Numbers are from https://letx.app/stats (verified 22 Dec 2026). Update them in one place:
 %% the \newcommand block right below.
 
 \documentclass[10pt,a4paper]{article}
 
 % ---------- numbers and links you will want to update ----------
-\newcommand{\lxUsers}{11,300+}
-\newcommand{\lxInstitutions}{750+}
-\newcommand{\lxCountries}{75+}
+\newcommand{\lxUsers}{19,400+}
+\newcommand{\lxInstitutions}{1,100+}
+\newcommand{\lxCountries}{95+}
 \newcommand{\lxTemplates}{1,000+}
-\newcommand{\lxCompiles}{80,000}
-\newcommand{\lxAsOf}{Nov 2026}
+\newcommand{\lxCompiles}{160,000}
+\newcommand{\lxAsOf}{Dec 2026}
 % Paste the BRAC University DSpace URL of the thesis between the braces.
 % Leave it empty and the link is simply not printed.
 \def\dspaceurl{}
@@ -106,7 +106,7 @@ Member of \textbf{NVIDIA Inception}; startup credits from the \textbf{Google for
 \proj{letX}{Real-time collaborative LaTeX editor, the Overleaf alternative}%
   {\lnk{https://letx.app}{letx.app} \sep \lnk{https://letx.app/stats/}{live stats}}
 \begin{itemize}
-  \item Founded letX and wrote about \textbf{98\% of its 1,257 commits}, across product, backend, frontend, infrastructure
+  \item Founded letX and wrote about \textbf{99\% of its 4,080 commits}, across product, backend, frontend, infrastructure
         and operations. Launched \textbf{27 Jan 2026}; as of \lxAsOf{}:
         \textbf{\lxUsers{} registered users}, \textbf{\lxInstitutions{} universities and labs}, \textbf{\lxCountries{} countries}
         (counted from verified institutional email domains, not self-reported fields).
@@ -114,8 +114,8 @@ Member of \textbf{NVIDIA Inception}; startup credits from the \textbf{Google for
         API instances. Document text and project state (PDF, presence) run in two separate CRDT rooms so neither can corrupt
         the other. Unlimited collaborators on every plan.
   \item \textbf{Compile farm:} SQS-queued workers on AWS Fargate running \texttt{latexmk} on full TeX Live (5,000+ packages),
-        per-project pdfLaTeX / XeLaTeX / LuaLaTeX, SyncTeX. A typical compile takes \textbf{about 6\,s end to end}
-        (2\,s median queue plus 3.7\,s median compile). Over \lxCompiles{} compiles in the last 30 days.
+        per-project pdfLaTeX / XeLaTeX / LuaLaTeX, SyncTeX. A typical compile takes \textbf{about 2.5\,s end to end}
+        (the published median; nine in ten finish within 13\,s). Over \lxCompiles{} compiles in the last 30 days.
   \item \textbf{Lexi, the in-editor AI agent} (\lnk{https://letx.app/lexi/}{letx.app/lexi}): reads the real compile log,
         edits the source in place and rebuilds, instead of guessing from pasted errors. 19 commands
         (\texttt{/fix}, \texttt{/table}, \texttt{/diagram}, \texttt{/image-to-tex}, \texttt{/pdf-to-tex}, \texttt{/slides}, \dots),
@@ -123,11 +123,11 @@ Member of \textbf{NVIDIA Inception}; startup credits from the \textbf{Google for
   \item \textbf{First-party hosted MCP server} (\lnk{https://letx.app/mcp/}{letx.app/mcp} \sep
         \lnk{https://glama.ai/mcp/connectors/app.letx/letx}{listed on Glama}): self-hosted OAuth 2.1 and 13 tools, so Claude,
         ChatGPT and Claude Code can search templates, edit projects and compile PDFs inside a user's account.
-  \item \textbf{\lxTemplates{} compile-tested templates} across 21 categories (102 university templates, 178 CVs, IEEE, Springer,
+  \item \textbf{\lxTemplates{} compile-tested templates} across 21 categories (103 university templates, 178 CVs, IEEE, Springer,
         Nature, NeurIPS, NASA and NSF formats), produced by a template factory with a compile gate and a duplicate gate,
         and open-sourced on \lnk{https://github.com/Shahriar-Labs/latex-templates}{GitHub}.
   \item \textbf{Business layer:} paid and academic plans with LemonSqueezy billing, an entitlement service as the single source
-        of truth, academic-status verification with a vision model, two-way GitHub sync, and an interface in eight languages.
+        of truth, academic-status verification with a vision model, two-way GitHub sync, and an interface in twelve languages.
         Features ship behind per-feature audiences (staff, then everyone) instead of a staging environment.
   \item \textbf{Platform and security:} Go, pgx, sqlc, PostgreSQL 15 and Redis 7 on ECS Fargate (ap-south-1), React 18 +
         CodeMirror 6 on Cloudflare Pages, Terraform, keyless GitHub Actions deploys through OIDC. Ran full-stack security
@@ -144,7 +144,7 @@ Member of \textbf{NVIDIA Inception}; startup credits from the \textbf{Google for
   \item \textbf{Outreach engine:} a SQLite graph of institutions, researchers and papers for email outreach to research labs:
         templates, a linter that blocks any unverified number, and replies threaded in one conversation. A person sends every email.
   \item \textbf{Search and AI-answer-engine optimisation:} prerendered pages, structured data, \texttt{llms.txt},
-        \lnk{https://letx.app/learn/problems/}{51 answer-first LaTeX guides}, sourced comparison pages and
+        \lnk{https://letx.app/learn/problems/}{53 answer-first LaTeX guides}, sourced comparison pages and
         \lnk{https://letx.app/tools/}{free browser tools}, so letX is found and cited by search engines and AI assistants.
   \item \textbf{Running the company from an AI assistant:} a private operations MCP connector (22 tools: analytics, billing,
         compile queue, email, academic reviews, account recovery), an admin console, a production release test that runs
